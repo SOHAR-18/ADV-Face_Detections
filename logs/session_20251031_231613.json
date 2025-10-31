@@ -1,0 +1,11 @@
+{
+  "start_time": "2025-10-31T23:14:46.493358",
+  "total_faces_detected": 3,
+  "max_faces_at_once": 2,
+  "emotion_estimates": {
+    "smiling": 0,
+    "neutral": 2316
+  },
+  "attention_time": 0,
+  "end_time": "2025-10-31T23:16:13.860984"
+}
