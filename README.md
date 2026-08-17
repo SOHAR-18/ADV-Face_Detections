@@ -366,6 +366,4 @@ For questions or help, open an issue.
 
 ---
 
-Replace placeholders (model names, dataset paths, and script names) with your project's exact file names and commands. If you want, I can:
-- Create this README.md file in the repository for you,
-- Or customize it to match exact scripts, model names, and dataset paths already in your codebase.
+
